@@ -305,5 +305,5 @@ class FireStoreCrud {
     }
   }
 
-  // Stream<List<model.User>> getUsers() => _firestore.collection('users').snapshots().transform(Utils.transformer(model.User.fromSnap));
+  // Stream<List<model.AppUser>> getUsers() => _firestore.collection('users').snapshots().transform(Utils.transformer(model.AppUser.fromSnap));
 }

@@ -1,13 +1,13 @@
 import 'package:cloud_firestore/cloud_firestore.dart';
 import 'package:health_tracker/shared/constants/consts_variables.dart';
 
-class User {
+class AppUser {
   final String uid, photoUrl, username, email, bio;
   final Sex? sex;
   final bool isDarkMode;
   final List bookmarkedRecipes, followers, following;
 
-  const User(
+  const AppUser(
       {required this.username,
       required this.uid,
       required this.sex,
@@ -19,10 +19,10 @@ class User {
       required this.followers,
       required this.following});
 
-  static User fromSnap(DocumentSnapshot snap) {
+  static AppUser fromSnap(DocumentSnapshot snap) {
     var snapshot = snap.data() as Map<String, dynamic>;
 
-    return User(
+    return AppUser(
         username: snapshot['username'],
         uid: snapshot['uid'],
         sex: snapshot['sex'] == 1 ? Sex.male : Sex.female,

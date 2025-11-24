@@ -3,13 +3,13 @@ import 'package:health_tracker/data/models/user_model.dart';
 import 'package:health_tracker/data/repositories/firebase_auth.dart';
 
 class UserProvider with ChangeNotifier {
-  User? _user;
+  AppUser? _user;
   final FirebaseAuthRepo _authRepo = FirebaseAuthRepo();
 
-  User get getUser => _user!;
+  AppUser get getUser => _user!;
 
   Future<void> refreshUser() async {
-    User user = await _authRepo.getUserDetails();
+    AppUser user = await _authRepo.getUserDetails();
     _user = user;
     notifyListeners();
   }

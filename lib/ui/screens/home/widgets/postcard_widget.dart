@@ -60,7 +60,7 @@ class _PostCardState extends State<PostCard> {
 
   @override
   Widget build(BuildContext context) {
-    final model.User user = Provider.of<UserProvider>(context).getUser;
+    final model.AppUser user = Provider.of<UserProvider>(context).getUser;
     return Container(
       decoration: BoxDecoration(
         borderRadius: BorderRadius.circular(20),

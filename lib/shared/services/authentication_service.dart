@@ -11,12 +11,12 @@ class AuthenticationService {
 
   // AuthenticationService(this._firebaseAuth, this._firestore);
 
-  Future<model.User> getUserDetails() async {
+  Future<model.AppUser> getUserDetails() async {
     User currentUser = _firebaseAuth.currentUser!;
 
     DocumentSnapshot documentSnapshot =
         await _firestore.collection('users').doc(currentUser.uid).get();
-    return model.User.fromSnap(documentSnapshot);
+    return model.AppUser.fromSnap(documentSnapshot);
   }
 
   // Stream<User?> get authStateChanges => _firebaseAuth.authStateChanges();
@@ -49,7 +49,7 @@ class AuthenticationService {
       UserCredential userCredential = await _firebaseAuth
           .createUserWithEmailAndPassword(email: email, password: password);
 
-      model.User user = model.User(
+      model.AppUser user = model.AppUser(
         username: name,
         sex: sex,
         uid: userCredential.user!.uid,
