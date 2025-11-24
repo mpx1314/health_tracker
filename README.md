@@ -50,3 +50,6 @@ Step-3 Run the app -
 - Flutter
 - Dart
 - Firebase
+
+## Documentation
+- [功能点与代码模块对照表](./FUNCTIONALITY_MODULES.md)
