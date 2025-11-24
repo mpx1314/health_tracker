@@ -14,13 +14,13 @@ class FirebaseAuthRepo implements UserRepository {
   final _firebaseAuth = FirebaseAuth.instance;
   final _firestore = FirebaseFirestore.instance;
 
-  Future<model.User> getUserDetails() async {
+  Future<model.AppUser> getUserDetails() async {
     User currentUser = _firebaseAuth.currentUser!;
 
     DocumentSnapshot documentSnapshot =
         await _firestore.collection('users').doc(currentUser.uid).get();
 
-    return model.User.fromSnap(documentSnapshot);
+    return model.AppUser.fromSnap(documentSnapshot);
   }
 
   @override
@@ -54,7 +54,7 @@ class FirebaseAuthRepo implements UserRepository {
           ? await FireStorage().uploadImageToStorage('profilePics', file, false)
           : 'https://i.stack.imgur.com/l60Hf.png';
 
-      model.User user = model.User(
+      model.AppUser user = model.AppUser(
         username: username,
         uid: cred.user!.uid,
         sex: sex,
