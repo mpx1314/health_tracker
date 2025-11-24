@@ -63,7 +63,7 @@ class _LoginScreenState extends State<LoginScreen> {
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
-                    Text('Welcome back!',
+                    Text('欢迎回来！',
                         style: Theme.of(context).textTheme.displayLarge?.copyWith(
                             fontSize: 20.sp,
                             letterSpacing: 2,
@@ -72,7 +72,7 @@ class _LoginScreenState extends State<LoginScreen> {
                       height: 1.5.h,
                     ),
                     Text(
-                      'Sign In To Continue !',
+                      '登录以继续使用！',
                       style: Theme.of(context).textTheme.titleMedium?.copyWith(
                             fontSize: 12.sp,
                             letterSpacing: 2,
@@ -82,12 +82,12 @@ class _LoginScreenState extends State<LoginScreen> {
                       height: 10.h,
                     ),
                     MyTextfield(
-                      hint: 'Email Address',
+                      hint: '邮箱地址',
                       icon: Icons.email,
                       keyboardtype: TextInputType.emailAddress,
                       validator: (value) {
                         return !Validators.isValidEmail(value!)
-                            ? 'Enter a valid email'
+                            ? '请输入有效的邮箱地址'
                             : null;
                       },
                       textEditingController: _emailController,
@@ -96,13 +96,13 @@ class _LoginScreenState extends State<LoginScreen> {
                       height: 4.h,
                     ),
                     MyTextfield(
-                      hint: 'Password',
+                      hint: '密码',
                       icon: Icons.password,
                       keyboardtype: TextInputType.text,
                       obscure: true,
                       validator: (value) {
                         return value!.length < 6
-                            ? "Enter min. 6 characters"
+                            ? "请输入至少6位密码"
                             : null;
                       },
                       textEditingController: _passwordController,
@@ -113,7 +113,7 @@ class _LoginScreenState extends State<LoginScreen> {
                     ButtonWidget(
                         color: MyThemes.primary,
                         width: 80.w,
-                        title: 'Login',
+                        title: '登录',
                         func: () async {
                           bool isConnected =
                               await InternetConnectionChecker().hasConnection;
@@ -125,7 +125,7 @@ class _LoginScreenState extends State<LoginScreen> {
                           } else {
                             MySnackBar.error(
                                 message:
-                                    'Please Check Your Internet Connection',
+                                    '请检查您的网络连接',
                                 color: Colors.red,
                                 context: context);
                           }
@@ -137,7 +137,7 @@ class _LoginScreenState extends State<LoginScreen> {
                       mainAxisAlignment: MainAxisAlignment.center,
                       children: [
                         Text(
-                          'Don\'t have an Account ?',
+                          '还没有账户？',
                           style: Theme.of(context)
                               .textTheme
                               .titleMedium
@@ -157,7 +157,7 @@ class _LoginScreenState extends State<LoginScreen> {
                                         const SignUpScreen()));
                           },
                           child: Text(
-                            'Sign Up',
+                            '注册',
                             style: Theme.of(context)
                                 .textTheme
                                 .displayLarge
@@ -180,7 +180,7 @@ class _LoginScreenState extends State<LoginScreen> {
                           width: 15,
                         ),
                         Text(
-                          'Or',
+                          '或者',
                           style: Theme.of(context)
                               .textTheme
                               .displayLarge
@@ -215,7 +215,7 @@ class _LoginScreenState extends State<LoginScreen> {
                             // }
                             ScaffoldMessenger.of(context).showSnackBar(SnackBar(
                               content: Text(
-                                'It will be added soon !!',
+                                '即将添加！',
                                 style: Theme.of(context)
                                     .textTheme
                                     .displayLarge
@@ -239,7 +239,7 @@ class _LoginScreenState extends State<LoginScreen> {
                           onTap: () {
                             ScaffoldMessenger.of(context).showSnackBar(SnackBar(
                               content: Text(
-                                'It will be added soon !!',
+                                '即将添加！',
                                 style: Theme.of(context)
                                     .textTheme
                                     .displayLarge

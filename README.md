@@ -1,52 +1,52 @@
-# <center> <img align="center" src="./assets/images/app_logo.png" height="36"/> Health Tracker <center/>
+# <center> <img align="center" src="./assets/images/app_logo.png" height="36"/> 健康追踪器 <center/>
 
 
-A mobile application with the goal of helping people track their fitness progress, encourage a healthier lifestyle using gamification, and connect fitness enthusiasts from around the world.
+一个旨在帮助人们追踪健身进度、通过游戏化鼓励更健康的生活方式，并连接世界各地健身爱好者的移动应用程序。
 
 ![App screenshots](./screenshots/group.png)
 
 
-# Core Features 
-- a diary for tracking daily activity, weight, calories, nutrition, water, heart rate ...etc
-- healthy recipes based on your fitness goals with nutrition details and cooking steps.
-- workouts and diet plans.
-- daily, weekly, and monthly challenges.
-- a community feed.
+# 核心功能 
+- 日记功能，用于追踪日常活动、体重、卡路里、营养、饮水、心率等
+- 基于您的健身目标提供健康食谱，包含营养细节和烹饪步骤。
+- 锻炼和饮食计划。
+- 每日、每周和每月挑战。
+- 社区动态。
 
-- ## Additional Features
-- Firebase authentication (Email, Google, Facebook)
-- Firebase Firestore & Cloud Storage integration
-- API integration (Spoonacular, FDC, Open Food Facts... etc)
-- Heart rate sensor
-- Barcode scanner
+- ## 附加功能
+- Firebase 认证 (邮箱、谷歌、脸书)
+- Firebase Firestore 和云存储集成
+- API 集成 (Spoonacular, FDC, Open Food Facts 等)
+- 心率传感器
+- 条码扫描器
 
-# Built with 
+# 使用以下技术构建 
  - <img align="center" src="https://img.icons8.com/color/48/000000/flutter.png" height="30"/> Flutter 
  - <img align="center" src="https://img.icons8.com/color/48/000000/firebase.png" height="30"/> Firebase
 
-# screenshots 
+# 截图 
 ![App screenshots](./screenshots/ss1.png)
 ![App screenshots](./screenshots/dark.png)
 ![App screenshots](./screenshots/light.png)
 
-## Getting Started
-Step-1 Download or clone this repository -
+## 开始使用
+步骤1 下载或克隆此仓库 -
 
     git clone https://github.com/anisdhia/health_tracker.git
 
-Step-2 Open the root directory and type this command -
+步骤2 打开根目录并输入以下命令 -
 
     flutter pub get
 
-Step-3 Run the app -
+步骤3 运行应用 -
 
     flutter run
 
-// note: make sure you add your own api keys in `lib/data/repositories/api_keys.dart` file
+// 注意: 请确保在 `lib/data/repositories/api_keys.dart` 文件中添加您自己的API密钥
 
-## Required Tools
+## 必需工具
 - Android Studio
-- Visual Studio Code (Optional)
+- Visual Studio Code (可选)
 - Flutter
 - Dart
 - Firebase
